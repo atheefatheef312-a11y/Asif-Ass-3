@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Web Development Workshop 2026</h1>
+
+<p>
+This workshop helps students learn HTML, CSS and JavaScript.
+Participants will gain knowledge about front-end development.
+</p>
+
+<h2>Event Information</h2>
+
+<table>
+<tr>
+<th>Event Date</th>
+<th>Time</th>
+<th>Venue</th>
+<th>Organizer</th>
+</tr>
+
+<tr>
+<td>25 March 2026</td>
+<td>10:00 AM</td>
+<td>College Seminar Hall</td>
+<td>Computer Science Department</td>
+</tr>
+</table>
+
+<h2>Event Registration Form</h2>
+
+<form id="registrationForm">
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Name:</label><br>
+<input type="text" id="name"><br><br>
+
+<label>Email:</label><br>
+<input type="email" id="email"><br><br>
+
+<label>Phone Number:</label><br>
+<input type="tel" id="phone"><br><br>
+
+<label>Date of Birth:</label><br>
+<input type="date" id="dob"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+
+</fieldset>
+
+<fieldset>
+<legend>Event Selection</legend>
+
+<label>Select Event:</label><br>
+
+<select id="event">
+<option value="">Select Event</option>
+<option>Web Development</option>
+<option>AI Workshop</option>
+<option>Cyber Security Seminar</option>
+<option>Data Science Bootcamp</option>
+</select>
+
+<br><br>
+
+<label>Mode of Participation:</label><br>
+
+<input type="radio" name="mode" value="Online"> Online
+<input type="radio" name="mode" value="Offline"> Offline
+
+</fieldset>
+
+<fieldset>
+<legend>Additional Details</legend>
+
+<label>College / Company Name:</label><br>
+<input type="text" id="college"><br><br>
+
+<label>Upload ID Proof:</label><br>
+<input type="file"><br><br>
+
+<label>Comments / Expectations:</label><br>
+<textarea rows="4" cols="40"></textarea>
+
+</fieldset>
+
+<br>
+
+<input type="checkbox" id="confirm"> I confirm that the above details are correct.
+
+<br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+<p id="successMessage"></p>
+
+<h2>Registered Participants</h2>
+
+<table id="participantsTable">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Event</th>
+<th>Mode</th>
+</tr>
+
+</table>
+
+<footer>
+
+<p>Contact Email: helpdesk@event.com</p>
+<p>Help Desk Number: +91 9876543210</p>
+<p>© 2026 Event Organization</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
